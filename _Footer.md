@@ -1,1 +1,3 @@
-![ER Diagram](https://app.diagrams.net/#Hbursachelio%2Frails%2Fex_5%2FДиаграмма%20без%20названия.drawio)
+![ER Diagram](
+![image](https://github.com/bursachelio/rails/assets/115031282/921e7b9e-6bc8-41f5-842a-efea75a63955)
+)
