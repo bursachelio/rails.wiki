@@ -1,2 +1,2 @@
-![ER Diagram](https://app.diagrams.net/#Lдиаграмма%20тест.drawio)
+![ER Diagram](https://drive.google.com/drive/my-drive)
 
