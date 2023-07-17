@@ -1,2 +1,2 @@
-![ER Diagram](https://drive.google.com/file/d/1WwNN_zOx8cI_rVMSUZoxMJE7Fzu3w3n4/view?usp=sharing)
+![ER Diagram](https://github.com/bursachelio/rails/blob/ex_5/Диаграмма%20без%20названия.drawio.png)
 
